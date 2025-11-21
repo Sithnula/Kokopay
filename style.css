@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffb9e9, #84c3ff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15); /* glass effect */
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    color: #000; /* default black text */
+}
+
+img {
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #000; /* black text */
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #000; /* black text */
+    margin-bottom: 30px;
+}
+
+input[type="number"], input[type="text"], select {
+    padding: 15px;
+    width: 100%;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #000; /* black input text */
+    transition: all 0.3s ease;
+}
+
+input[type="number"]::placeholder,
+input[type="text"]::placeholder {
+    color: #000; /* black placeholder text */
+    opacity: 0.7;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus,
+select:focus {
+    background-color: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+button {
+    padding: 15px 25px;
+    width: 100%;
+    background: linear-gradient(135deg, #8e0c64, #3b0675);
+    color: #fff; /* keep button text white for readability */
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #3b0675, #8e0c64);
+}
+
+#result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #000; /* black text */
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+#checkout {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+#checkout:hover {
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    input[type="number"], input[type="text"], select {
+        font-size: 1rem;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 12px 20px;
+    }
+
+    #result {
+        font-size: 1rem;
+        padding: 15px;
+    }
+}
